@@ -1,0 +1,16 @@
+# Environment & API keys (JANGAN commit ke GitHub!)
+.env
+.env.*
+!.env.example
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
